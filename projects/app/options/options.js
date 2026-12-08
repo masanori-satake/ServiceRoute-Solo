@@ -136,7 +136,10 @@ function setupEventListeners() {
       const modalMessage = document.getElementById("modal-message");
 
       if (!name || !url) {
-        alert(chrome.i18n.getMessage("alertNameUrlRequired"));
+        modalMessage.textContent = chrome.i18n.getMessage(
+          "alertNameUrlRequired",
+        );
+        modalMessage.style.display = "block";
         return;
       }
 
@@ -190,7 +193,8 @@ function setupEventListeners() {
           },
         );
       } catch (e) {
-        alert(chrome.i18n.getMessage("alertInvalidUrl"));
+        modalMessage.textContent = chrome.i18n.getMessage("alertInvalidUrl");
+        modalMessage.style.display = "block";
       }
     });
 
@@ -362,7 +366,7 @@ function setupEventListeners() {
             if (!granted) {
               importConfirmModal.style.display = "none";
               fileInput.value = "";
-              alert(chrome.i18n.getMessage("alertImportCancelled"));
+              showMessageModal(chrome.i18n.getMessage("alertImportCancelled"));
               return;
             }
           }
@@ -410,7 +414,7 @@ function setupEventListeners() {
         confirmBtn.parentNode.replaceChild(newConfirmBtn, confirmBtn);
         newConfirmBtn.addEventListener("click", onConfirm);
       } catch (err) {
-        alert(chrome.i18n.getMessage("alertImportFailed"));
+        showMessageModal(chrome.i18n.getMessage("alertImportFailed"));
         console.error(err);
       }
     };
@@ -565,6 +569,20 @@ function clearAddForm() {
   document.getElementById("url").value = "";
   document.getElementById("loginKeyword").value = "";
   document.getElementById("redirect-url").value = "";
+}
+
+// ブラウザ標準の警告ダイアログの代わりに使う自前モーダル
+function showMessageModal(message) {
+  const modal = document.getElementById("message-modal");
+  document.getElementById("message-modal-text").textContent = message;
+  modal.style.display = "flex";
+  const closeBtn = document.getElementById("close-message-modal");
+  const handleClose = () => {
+    modal.style.display = "none";
+    closeBtn.removeEventListener("click", handleClose);
+  };
+  closeBtn.addEventListener("click", handleClose);
+  closeBtn.focus();
 }
 
 function showSnackbar(message) {
