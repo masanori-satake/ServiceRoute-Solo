@@ -39,6 +39,12 @@
         --md-sys-color-outline: #74777f;
       }
 
+      /* Reserve the scrollbar gutter so content does not shift (and no
+         horizontal scrollbar appears) when the vertical scrollbar toggles. */
+      html {
+        scrollbar-gutter: stable;
+      }
+
       body {
         font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         background-color: var(--md-sys-color-surface);
