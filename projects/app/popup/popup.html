@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -210,12 +210,22 @@
   </head>
   <body>
     <header>
-      <h1>サービス状況</h1>
+      <h1 data-i18n="popupTitle">サービス状況</h1>
       <div class="header-actions">
-        <button id="open-settings" class="btn-icon" title="設定">
+        <button
+          id="open-settings"
+          class="btn-icon"
+          title="設定"
+          data-i18n-title="settingsTitle"
+        >
           <span class="material-symbols-outlined">settings</span>
         </button>
-        <button id="recheck-btn" class="btn-icon" title="今すぐ再チェック">
+        <button
+          id="recheck-btn"
+          class="btn-icon"
+          title="今すぐ再チェック"
+          data-i18n-title="recheckNowTitle"
+        >
           <span class="material-symbols-outlined" id="recheck-icon"
             >refresh</span
           >
@@ -226,10 +236,15 @@
     <main id="service-container">
       <!-- サービスリストはここに挿入されます -->
       <div class="empty-state">
-        サービスが登録されていません。<br />設定から追加してください。
+        <span data-i18n="emptyServicesLine1"
+          >サービスが登録されていません。</span
+        ><br /><span data-i18n="emptyServicesLine2"
+          >設定から追加してください。</span
+        >
       </div>
     </main>
 
+    <script src="../i18n.js"></script>
     <script src="popup.js"></script>
   </body>
 </html>

@@ -10,5 +10,315 @@
   "short_name": {
     "description": "Short name of the extension",
     "message": "ServiceRoute"
+  },
+  "popupTitle": {
+    "message": "サービス状況"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "recheckNowTitle": {
+    "message": "今すぐ再チェック"
+  },
+  "emptyServicesLine1": {
+    "message": "サービスが登録されていません。"
+  },
+  "emptyServicesLine2": {
+    "message": "設定から追加してください。"
+  },
+  "openServiceTitle": {
+    "message": "$NAME$ ($URL$) を開く",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      }
+    }
+  },
+  "failureSince": {
+    "message": "($DURATION$前から)",
+    "placeholders": {
+      "duration": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationSeconds": {
+    "message": "数秒"
+  },
+  "durationMinutes": {
+    "message": "$MINUTES$分",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationHours": {
+    "message": "$HOURS$時間",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusWaiting": {
+    "message": "監視待機中"
+  },
+  "statusLoginRequired": {
+    "message": "要ログイン（CAPTCHA等）"
+  },
+  "statusRedirectDetected": {
+    "message": "リダイレクト検知"
+  },
+  "statusOperational": {
+    "message": "正常稼働中"
+  },
+  "statusAuthError": {
+    "message": "認証・権限エラー"
+  },
+  "statusRateLimited": {
+    "message": "接続一時制限中"
+  },
+  "statusServerError": {
+    "message": "サーバー障害"
+  },
+  "statusNetworkError": {
+    "message": "ネットワークエラー（プロキシ等）"
+  },
+  "statusHttp": {
+    "message": "HTTP $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "ServiceRoute-Solo 設定"
+  },
+  "soloSeriesTitle": {
+    "message": "Solo/Duoシリーズ"
+  },
+  "monitoringHoursTitle": {
+    "message": "監視時間設定"
+  },
+  "startLabel": {
+    "message": "開始"
+  },
+  "endLabel": {
+    "message": "終了"
+  },
+  "weekendsOffLabel": {
+    "message": "土日はチェックしない"
+  },
+  "servicesTitle": {
+    "message": "監視対象サービス"
+  },
+  "addServiceTitle": {
+    "message": "サービスを追加"
+  },
+  "exportImportTitle": {
+    "message": "エクスポート/インポート"
+  },
+  "importModeLabel": {
+    "message": "インポート設定:"
+  },
+  "importAppendLabel": {
+    "message": "追記"
+  },
+  "importOverwriteLabel": {
+    "message": "上書き"
+  },
+  "exportButton": {
+    "message": "エクスポート"
+  },
+  "importButton": {
+    "message": "インポート"
+  },
+  "legendTitle": {
+    "message": "ステータス凡例"
+  },
+  "legendSymbol": {
+    "message": "シンボル"
+  },
+  "legendStatus": {
+    "message": "状態"
+  },
+  "legendDescription": {
+    "message": "説明"
+  },
+  "legendOkStatus": {
+    "message": "正常稼働"
+  },
+  "legendOkDesc": {
+    "message": "サービスは正常に動作しています。"
+  },
+  "legendLoginStatus": {
+    "message": "要ログイン"
+  },
+  "legendLoginDesc": {
+    "message": "SSOやログイン画面にリダイレクトされました。"
+  },
+  "legendWarningStatus": {
+    "message": "注意"
+  },
+  "legendWarningDesc": {
+    "message": "通常とは異なるHTTPステータスを検知しました。"
+  },
+  "legendErrorStatus": {
+    "message": "障害発生中"
+  },
+  "legendErrorDesc": {
+    "message": "サーバーエラーや接続不可の状態です。"
+  },
+  "legendAuthDesc": {
+    "message": "401/403エラーが発生しました。設定を確認してください。"
+  },
+  "legendRateLimitedStatus": {
+    "message": "接続制限"
+  },
+  "legendRateLimitedDesc": {
+    "message": "429 Too Many Requests が発生しています。"
+  },
+  "legendRedirectDesc": {
+    "message": "URLのリダイレクトを検知しました。監視URLを更新することを検討してください。"
+  },
+  "legendOffHoursStatus": {
+    "message": "監視時間外"
+  },
+  "legendOffHoursDesc": {
+    "message": "設定された監視時間外のため停止中です。"
+  },
+  "addServiceModalTitle": {
+    "message": "サービスの追加"
+  },
+  "editServiceModalTitle": {
+    "message": "サービスの編集"
+  },
+  "serviceNameLabel": {
+    "message": "サービス名"
+  },
+  "serviceNamePlaceholder": {
+    "message": "例: メインサービス"
+  },
+  "redirectDetectedLabel": {
+    "message": "リダイレクト先を検知しました:"
+  },
+  "applyRedirectButton": {
+    "message": "反映"
+  },
+  "loginKeywordLabel": {
+    "message": "認証切れ検知キーワード（任意）"
+  },
+  "loginKeywordPlaceholder": {
+    "message": "例: login"
+  },
+  "cancelButton": {
+    "message": "キャンセル"
+  },
+  "addAndApproveButton": {
+    "message": "追加して権限を承認"
+  },
+  "applyAndApproveButton": {
+    "message": "適用して権限を承認"
+  },
+  "importConfirmTitle": {
+    "message": "設定をインポートしますか？"
+  },
+  "importAndApproveButton": {
+    "message": "インポートして権限を承認"
+  },
+  "deleteConfirmTitle": {
+    "message": "サービスを削除しますか？"
+  },
+  "deleteConfirmPrefix": {
+    "message": "このサービス「"
+  },
+  "deleteConfirmSuffix": {
+    "message": "」の監視設定を削除します。この操作は取り消せません。"
+  },
+  "deleteButton": {
+    "message": "削除する"
+  },
+  "deleteServiceTitle": {
+    "message": "削除"
+  },
+  "closeButton": {
+    "message": "閉じる"
+  },
+  "soloCategoryProductivity": {
+    "message": "作業効率化"
+  },
+  "soloCategoryEducationMeeting": {
+    "message": "会議/授業支援"
+  },
+  "soloCategoryDeveloper": {
+    "message": "開発者向け"
+  },
+  "soloCategoryEditor": {
+    "message": "エディタ拡張"
+  },
+  "storeUnpublishedTitle": {
+    "message": "Chrome Web Store: 未公開"
+  },
+  "storeUnpublishedAria": {
+    "message": "$PRODUCT$ - Chrome Web Store: 未公開",
+    "placeholders": {
+      "product": {
+        "content": "$1"
+      }
+    }
+  },
+  "snackbarHoursSaved": {
+    "message": "監視時間を保存しました"
+  },
+  "alertNameUrlRequired": {
+    "message": "サービス名とURLを入力してください"
+  },
+  "permissionDeniedMessage": {
+    "message": "権限が拒否されたため、サービスを登録できません。監視を行うには「承認」が必要です。"
+  },
+  "alertInvalidUrl": {
+    "message": "有効なURLを入力してください。"
+  },
+  "snackbarExported": {
+    "message": "設定をエクスポートしました"
+  },
+  "snackbarNothingToImport": {
+    "message": "インポートする新しい設定はありません"
+  },
+  "importOverwriteMessage": {
+    "message": "現在の設定を上書きして、$COUNT$件のサービスをインポートします。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importAppendMessage": {
+    "message": "$COUNT$件の新しいサービスを追加インポートします。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importPermissionNote": {
+    "message": " 監視のために必要な権限の承認を求めます。"
+  },
+  "alertImportCancelled": {
+    "message": "権限が承認されなかったため、インポートを中止しました。"
+  },
+  "snackbarImported": {
+    "message": "設定をインポートしました"
+  },
+  "alertImportFailed": {
+    "message": "インポートに失敗しました。ファイル形式を確認してください。"
+  },
+  "noServicesRegistered": {
+    "message": "登録されているサービスはありません"
   }
 }

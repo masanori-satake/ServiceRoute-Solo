@@ -10,5 +10,315 @@
   "short_name": {
     "description": "Short name of the extension",
     "message": "ServiceRoute"
+  },
+  "popupTitle": {
+    "message": "Service Status"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "recheckNowTitle": {
+    "message": "Recheck now"
+  },
+  "emptyServicesLine1": {
+    "message": "No services registered yet."
+  },
+  "emptyServicesLine2": {
+    "message": "Add one from Settings."
+  },
+  "openServiceTitle": {
+    "message": "Open $NAME$ ($URL$)",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "url": {
+        "content": "$2"
+      }
+    }
+  },
+  "failureSince": {
+    "message": "(for $DURATION$)",
+    "placeholders": {
+      "duration": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationSeconds": {
+    "message": "a few seconds"
+  },
+  "durationMinutes": {
+    "message": "$MINUTES$ min",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationHours": {
+    "message": "$HOURS$ h",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusWaiting": {
+    "message": "Waiting to check"
+  },
+  "statusLoginRequired": {
+    "message": "Login required (CAPTCHA, etc.)"
+  },
+  "statusRedirectDetected": {
+    "message": "Redirect detected"
+  },
+  "statusOperational": {
+    "message": "Operational"
+  },
+  "statusAuthError": {
+    "message": "Authentication / permission error"
+  },
+  "statusRateLimited": {
+    "message": "Temporarily rate-limited"
+  },
+  "statusServerError": {
+    "message": "Server error"
+  },
+  "statusNetworkError": {
+    "message": "Network error (proxy, etc.)"
+  },
+  "statusHttp": {
+    "message": "HTTP $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "ServiceRoute-Solo Settings"
+  },
+  "soloSeriesTitle": {
+    "message": "Solo/Duo Series"
+  },
+  "monitoringHoursTitle": {
+    "message": "Monitoring Hours"
+  },
+  "startLabel": {
+    "message": "Start"
+  },
+  "endLabel": {
+    "message": "End"
+  },
+  "weekendsOffLabel": {
+    "message": "Don't check on weekends"
+  },
+  "servicesTitle": {
+    "message": "Monitored Services"
+  },
+  "addServiceTitle": {
+    "message": "Add service"
+  },
+  "exportImportTitle": {
+    "message": "Export / Import"
+  },
+  "importModeLabel": {
+    "message": "Import mode:"
+  },
+  "importAppendLabel": {
+    "message": "Append"
+  },
+  "importOverwriteLabel": {
+    "message": "Overwrite"
+  },
+  "exportButton": {
+    "message": "Export"
+  },
+  "importButton": {
+    "message": "Import"
+  },
+  "legendTitle": {
+    "message": "Status Legend"
+  },
+  "legendSymbol": {
+    "message": "Symbol"
+  },
+  "legendStatus": {
+    "message": "Status"
+  },
+  "legendDescription": {
+    "message": "Description"
+  },
+  "legendOkStatus": {
+    "message": "Operational"
+  },
+  "legendOkDesc": {
+    "message": "The service is operating normally."
+  },
+  "legendLoginStatus": {
+    "message": "Login required"
+  },
+  "legendLoginDesc": {
+    "message": "Redirected to SSO or a login screen."
+  },
+  "legendWarningStatus": {
+    "message": "Warning"
+  },
+  "legendWarningDesc": {
+    "message": "An unexpected HTTP status was detected."
+  },
+  "legendErrorStatus": {
+    "message": "Outage"
+  },
+  "legendErrorDesc": {
+    "message": "Server error or unreachable."
+  },
+  "legendAuthDesc": {
+    "message": "A 401/403 error occurred. Check your settings."
+  },
+  "legendRateLimitedStatus": {
+    "message": "Rate limited"
+  },
+  "legendRateLimitedDesc": {
+    "message": "429 Too Many Requests is occurring."
+  },
+  "legendRedirectDesc": {
+    "message": "A URL redirect was detected. Consider updating the monitored URL."
+  },
+  "legendOffHoursStatus": {
+    "message": "Outside monitoring hours"
+  },
+  "legendOffHoursDesc": {
+    "message": "Paused because it is outside the configured monitoring hours."
+  },
+  "addServiceModalTitle": {
+    "message": "Add Service"
+  },
+  "editServiceModalTitle": {
+    "message": "Edit Service"
+  },
+  "serviceNameLabel": {
+    "message": "Service name"
+  },
+  "serviceNamePlaceholder": {
+    "message": "e.g. Main service"
+  },
+  "redirectDetectedLabel": {
+    "message": "Redirect target detected:"
+  },
+  "applyRedirectButton": {
+    "message": "Apply"
+  },
+  "loginKeywordLabel": {
+    "message": "Session-expiry keyword (optional)"
+  },
+  "loginKeywordPlaceholder": {
+    "message": "e.g. login"
+  },
+  "cancelButton": {
+    "message": "Cancel"
+  },
+  "addAndApproveButton": {
+    "message": "Add and approve permission"
+  },
+  "applyAndApproveButton": {
+    "message": "Apply and approve permission"
+  },
+  "importConfirmTitle": {
+    "message": "Import settings?"
+  },
+  "importAndApproveButton": {
+    "message": "Import and approve permission"
+  },
+  "deleteConfirmTitle": {
+    "message": "Delete service?"
+  },
+  "deleteConfirmPrefix": {
+    "message": "Delete the monitoring settings for \""
+  },
+  "deleteConfirmSuffix": {
+    "message": "\". This cannot be undone."
+  },
+  "deleteButton": {
+    "message": "Delete"
+  },
+  "deleteServiceTitle": {
+    "message": "Delete"
+  },
+  "closeButton": {
+    "message": "Close"
+  },
+  "soloCategoryProductivity": {
+    "message": "Productivity"
+  },
+  "soloCategoryEducationMeeting": {
+    "message": "Meeting & Classroom Support"
+  },
+  "soloCategoryDeveloper": {
+    "message": "For Developers"
+  },
+  "soloCategoryEditor": {
+    "message": "Editor Extensions"
+  },
+  "storeUnpublishedTitle": {
+    "message": "Chrome Web Store: Not published yet"
+  },
+  "storeUnpublishedAria": {
+    "message": "$PRODUCT$ - Chrome Web Store: Not published yet",
+    "placeholders": {
+      "product": {
+        "content": "$1"
+      }
+    }
+  },
+  "snackbarHoursSaved": {
+    "message": "Monitoring hours saved"
+  },
+  "alertNameUrlRequired": {
+    "message": "Enter a service name and URL"
+  },
+  "permissionDeniedMessage": {
+    "message": "Permission was denied, so the service cannot be registered. Approval is required for monitoring."
+  },
+  "alertInvalidUrl": {
+    "message": "Enter a valid URL."
+  },
+  "snackbarExported": {
+    "message": "Settings exported"
+  },
+  "snackbarNothingToImport": {
+    "message": "No new settings to import"
+  },
+  "importOverwriteMessage": {
+    "message": "This will overwrite your current settings and import $COUNT$ service(s).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importAppendMessage": {
+    "message": "This will import $COUNT$ new service(s).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importPermissionNote": {
+    "message": " You will be asked to approve the permissions needed for monitoring."
+  },
+  "alertImportCancelled": {
+    "message": "Import cancelled because permission was not approved."
+  },
+  "snackbarImported": {
+    "message": "Settings imported"
+  },
+  "alertImportFailed": {
+    "message": "Import failed. Check the file format."
+  },
+  "noServicesRegistered": {
+    "message": "No services registered"
   }
 }

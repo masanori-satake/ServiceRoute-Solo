@@ -61,7 +61,7 @@ function setupEventListeners() {
     });
 
     notifySettingsUpdated();
-    showSnackbar("監視時間を保存しました");
+    showSnackbar(chrome.i18n.getMessage("snackbarHoursSaved"));
   };
 
   document.getElementById("start-time").addEventListener("change", saveHours);
@@ -136,7 +136,7 @@ function setupEventListeners() {
       const modalMessage = document.getElementById("modal-message");
 
       if (!name || !url) {
-        alert("サービス名とURLを入力してください");
+        alert(chrome.i18n.getMessage("alertNameUrlRequired"));
         return;
       }
 
@@ -151,7 +151,8 @@ function setupEventListeners() {
                 url,
                 loginKeyword,
                 status: "💤",
-                message: "監視待機中",
+                message: chrome.i18n.getMessage("statusWaiting"),
+                messageKey: "statusWaiting",
                 lastCheck: null,
                 failureSince: null,
               };
@@ -162,6 +163,8 @@ function setupEventListeners() {
                 if (oldService.url === url) {
                   serviceData.status = oldService.status;
                   serviceData.message = oldService.message;
+                  serviceData.messageKey = oldService.messageKey;
+                  serviceData.messageParams = oldService.messageParams;
                   serviceData.lastCheck = oldService.lastCheck;
                   serviceData.failureSince = oldService.failureSince;
                   if (oldService.redirectTarget) {
@@ -179,14 +182,15 @@ function setupEventListeners() {
               clearAddForm();
               renderServiceList();
             } else {
-              modalMessage.textContent =
-                "権限が拒否されたため、サービスを登録できません。監視を行うには「承認」が必要です。";
+              modalMessage.textContent = chrome.i18n.getMessage(
+                "permissionDeniedMessage",
+              );
               modalMessage.style.display = "block";
             }
           },
         );
       } catch (e) {
-        alert("有効なURLを入力してください。");
+        alert(chrome.i18n.getMessage("alertInvalidUrl"));
       }
     });
 
@@ -216,7 +220,7 @@ function setupEventListeners() {
     a.download = "ServiceRoute-settings.json";
     a.click();
     URL.revokeObjectURL(url);
-    showSnackbar("設定をエクスポートしました");
+    showSnackbar(chrome.i18n.getMessage("snackbarExported"));
   });
 
   // Import
@@ -325,19 +329,21 @@ function setupEventListeners() {
           servicesToImport.length === 0 &&
           !importedData.businessHours
         ) {
-          showSnackbar("インポートする新しい設定はありません");
+          showSnackbar(chrome.i18n.getMessage("snackbarNothingToImport"));
           fileInput.value = "";
           return;
         }
 
         // Show confirmation modal
-        let message =
+        let message = chrome.i18n.getMessage(
           mode === "overwrite"
-            ? `現在の設定を上書きして、${servicesToImport.length}件のサービスをインポートします。`
-            : `${servicesToImport.length}件の新しいサービスを追加インポートします。`;
+            ? "importOverwriteMessage"
+            : "importAppendMessage",
+          [String(servicesToImport.length)],
+        );
 
         if (uniqueOrigins.length > 0) {
-          message += " 監視のために必要な権限の承認を求めます。";
+          message += chrome.i18n.getMessage("importPermissionNote");
         }
 
         document.getElementById("import-confirm-message").textContent = message;
@@ -356,7 +362,7 @@ function setupEventListeners() {
             if (!granted) {
               importConfirmModal.style.display = "none";
               fileInput.value = "";
-              alert("権限が承認されなかったため、インポートを中止しました。");
+              alert(chrome.i18n.getMessage("alertImportCancelled"));
               return;
             }
           }
@@ -395,7 +401,7 @@ function setupEventListeners() {
           importConfirmModal.style.display = "none";
           renderServiceList();
           notifySettingsUpdated();
-          showSnackbar("設定をインポートしました");
+          showSnackbar(chrome.i18n.getMessage("snackbarImported"));
           fileInput.value = "";
         };
 
@@ -404,7 +410,7 @@ function setupEventListeners() {
         confirmBtn.parentNode.replaceChild(newConfirmBtn, confirmBtn);
         newConfirmBtn.addEventListener("click", onConfirm);
       } catch (err) {
-        alert("インポートに失敗しました。ファイル形式を確認してください。");
+        alert(chrome.i18n.getMessage("alertImportFailed"));
         console.error(err);
       }
     };
@@ -417,8 +423,7 @@ function renderServiceList() {
   list.innerHTML = "";
 
   if (services.length === 0) {
-    list.innerHTML =
-      '<li class="service-item" style="justify-content: center; color: var(--md-sys-color-on-surface-variant);">登録されているサービスはありません</li>';
+    list.innerHTML = `<li class="service-item" style="justify-content: center; color: var(--md-sys-color-on-surface-variant);">${escapeHtml(chrome.i18n.getMessage("noServicesRegistered"))}</li>`;
     return;
   }
 
@@ -440,7 +445,7 @@ function renderServiceList() {
         <span class="service-name">${escapeHtml(service.name)}</span>
         <span class="service-url">${escapeHtml(service.url)}</span>
       </div>
-      <button class="btn-icon delete-btn" data-index="${index}" title="削除">
+      <button class="btn-icon delete-btn" data-index="${index}" title="${escapeHtml(chrome.i18n.getMessage("deleteServiceTitle"))}">
         <span class="material-symbols-outlined">delete</span>
       </button>
     `;
@@ -517,8 +522,12 @@ function notifySettingsUpdated() {
 
 function openAddModal() {
   serviceToEditIndex = -1;
-  document.getElementById("modal-title").textContent = "サービスの追加";
-  document.getElementById("save-service").textContent = "追加して権限を承認";
+  document.getElementById("modal-title").textContent = chrome.i18n.getMessage(
+    "addServiceModalTitle",
+  );
+  document.getElementById("save-service").textContent = chrome.i18n.getMessage(
+    "addAndApproveButton",
+  );
   document.getElementById("modal-message").style.display = "none";
   document.getElementById("redirect-suggestion").style.display = "none";
   clearAddForm();
@@ -528,8 +537,12 @@ function openAddModal() {
 function openEditModal(index) {
   serviceToEditIndex = index;
   const service = services[index];
-  document.getElementById("modal-title").textContent = "サービスの編集";
-  document.getElementById("save-service").textContent = "適用して権限を承認";
+  document.getElementById("modal-title").textContent = chrome.i18n.getMessage(
+    "editServiceModalTitle",
+  );
+  document.getElementById("save-service").textContent = chrome.i18n.getMessage(
+    "applyAndApproveButton",
+  );
   document.getElementById("modal-message").style.display = "none";
 
   document.getElementById("name").value = service.name;
