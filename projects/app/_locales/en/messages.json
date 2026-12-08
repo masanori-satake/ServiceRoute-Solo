@@ -1,7 +1,7 @@
 {
   "appDesc": {
     "description": "Description of the extension shown in the browser and the store",
-    "message": "Check if web services & endpoints are up or failing. Lightweight, privacy-first, zero external server, 100% local status monitor."
+    "message": "Check if web services & endpoints are up or failing. Lightweight, privacy-first, zero external server status monitor. Fully local."
   },
   "appName": {
     "description": "Name of the extension shown in the browser and the store",
