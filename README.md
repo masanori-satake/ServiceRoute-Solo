@@ -1,9 +1,19 @@
 # ServiceRoute-Solo - Quick Web Service Status & Route Checker
 
-[![version](https://img.shields.io/badge/version-1.0.14-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.0.15-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/gkgjpkhcpijhdcaledmhggcceigkgoja?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/serviceroute-solo/gkgjpkhcpijhdcaledmhggcceigkgoja)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
+
+<p align="center">
+  <strong>Language / 言語:</strong> <a href="#english">English</a> | <a href="#japanese">日本語</a>
+</p>
+
+---
+
+<a id="english"></a>
+
+## English
 
 > A lightweight, privacy-first Chrome extension to instantly monitor web service status, track connectivity routes, and detect downtime right from your browser.
 
@@ -48,9 +58,19 @@ Modern software development and daily workflows rely on dozens of internal and c
 2. Grant host permissions when prompted upon adding a new domain.
 3. Click the extension icon in your toolbar to view real-time status and route updates for all configured endpoints.
 
+## Disclaimer
+
+This software is a personal open-source project and is provided "AS IS" without warranty of any kind. The developer assumes no responsibility for any damage arising from its use. Use at your own risk.
+
+## License
+
+[MIT License](LICENSE)
+
 ---
 
-## 🇯🇵 日本語
+<a id="japanese"></a>
+
+## 日本語
 
 ### タイトル
 
@@ -70,6 +90,7 @@ Modern software development and daily workflows rely on dozens of internal and c
 - **監視時間設定:** ユーザーの業務時間外（夜間・休日）は自動的にスリープし、無駄なトラフィックを発生させません。
 - **完全ローカル実行:** `optional_host_permissions` を活用。機密性の高い社内ネットワークのURLも安全に監視できるプライバシー最優先設計。
 - **Material 3 デザイン:** Google Material 3 (M3) に準拠した、直感的でモダンなUI。
+- **稼働状況の継続監視:** 重要な接続先を継続して確認し、Material Design 3 の表示で状態を分かりやすく示します。
 
 ### インストール方法
 
@@ -101,6 +122,10 @@ Modern software development and daily workflows rely on dozens of internal and c
 ### 免責事項
 
 本ソフトウェアは個人開発によるオープンソースプロジェクトであり、無保証 (AS IS) です。利用により生じたいかなる損害（データの消失、業務の中断等）についても、開発者は一切の責任を負いません。自己責任でご利用ください。
+
+### ライセンス
+
+[MIT License](LICENSE)
 
 ---
 
