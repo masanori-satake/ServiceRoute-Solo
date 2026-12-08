@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.16] - 2026-12-09
+
+### English
+
+- Reconciled the canonical store listing text under `store-listing/` against the live store text (2026-12-09) and recorded the result in both files: the detailed description in `edge.md` is a transcription of the README and differs from the live Edge listing, so which text wins must be decided at submission time (the body was not rewritten). Also fixed clear errors in `edge.md`: the Chrome Web Store links in the installation sections now point to Microsoft Edge Add-ons, the missing Edge public page URL and product ID were added, and the collapsed host-permission notation (`http://_/_`) was restored to `http://*/*` / `https://*/*` in both files. No behaviour change, and no store submission for this version.
+
+### 日本語
+
+- ストア掲載文の正本（`store-listing/`）をストア側の現行文と照合し（2026-12-09）、結果を両ファイルに記録しました。`edge.md` の詳細説明は README 転記で Edge の現行掲載文とは別物であり、どちらを正とするかは提出時に決める必要があります（本文の大書き換えは行っていません）。あわせて明らかな誤りを直しました。`edge.md` のインストール節の Chrome ウェブストアへのリンクを Microsoft Edge アドオンへ差し替え、欠けていた Edge 公開ページの URL と製品 ID を追加し、両ファイルで崩れていたホスト権限の表記（`http://_/_`）を `http://*/*` / `https://*/*` に戻しました。動作の変更はなく、この版はストアへ提出しません。
+
 ## [1.0.15] - 2026-12-09
 
 ### English

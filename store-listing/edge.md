@@ -1,10 +1,15 @@
 # ServiceRoute-Solo ストア掲載文正本（Microsoft Edge Add-ons）
 
-> READMEと `_locales` から起こしたもので、ストア側の現行文と未照合です。照合は提出時に行います。
+> READMEと `_locales` から起こしたもので、2026-12-09 にストア側の現行文と照合済みです。
+> **照合結果: この詳細説明は README 転記で、Edge の現行掲載文とは別物です。**
+> 詳細本文の大書き換えは行っていないため、提出時は現行文を取り込むかこの文で
+> 置き換えるかを決めてから使ってください。
 
 ## 基本情報
 
 - ストア: Microsoft Edge Add-ons
+- 公開ページ: https://microsoftedge.microsoft.com/addons/detail/nbnjdnbmglineinhnjklmfgcnblbofoo
+- 製品 ID（Partner Center）: `97339d82-327b-4774-b32c-284815f78bda`
 - カテゴリ: Productivity（提出時に確定）
 
 ## 名前
@@ -54,11 +59,9 @@ Modern software development and daily workflows rely on dozens of internal and c
 
 ## Installation
 
-### 🚀 From Chrome Web Store (Recommended)
+### 🚀 From Microsoft Edge Add-ons (Recommended)
 
-<a href="https://chromewebstore.google.com/detail/serviceroute-solo/gkgjpkhcpijhdcaledmhggcceigkgoja">
-  <img src="projects/web/assets/chrome-web-store-badge.png" alt="Available in the Chrome Web Store" />
-</a>
+[Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/nbnjdnbmglineinhnjklmfgcnblbofoo)
 
 ### 🛠️ From Source Code
 
@@ -98,11 +101,9 @@ Modern software development and daily workflows rely on dozens of internal and c
 
 ### インストール方法
 
-#### 🚀 Chrome ウェブストアからインストール（推奨）
+#### 🚀 Microsoft Edge アドオンからインストール（推奨）
 
-<a href="https://chromewebstore.google.com/detail/serviceroute-solo/gkgjpkhcpijhdcaledmhggcceigkgoja">
-  <img src="projects/web/assets/chrome-web-store-badge.png" alt="Chrome ウェブストアで入手" />
-</a>
+[Microsoft Edge アドオン](https://microsoftedge.microsoft.com/addons/detail/nbnjdnbmglineinhnjklmfgcnblbofoo)
 
 #### 🛠️ ソースコードからインストール
 
@@ -136,10 +137,10 @@ Modern software development and daily workflows rely on dozens of internal and c
 - データ収集: なし。設定とデータは端末内（chrome.storage.local）に保存し、開発者のサーバーへ送信しません。
 - リモートコード: 使用しません。
 - 権限: storage, idle, alarms
-- ホスト権限: http://_/_, https://_/_
+- ホスト権限（任意）: `http://*/*`, `https://*/*`
 
 ## 提出時チェック
 
-- ストア側現行文との照合
+- 提出時点のストア現行文との再照合（前回照合: 2026-12-09。詳細説明は現行文と別物のため、どちらを正とするか提出時に確定）
 - 短い説明と `_locales` の一致
 - 申告内容と manifest 権限の一致
