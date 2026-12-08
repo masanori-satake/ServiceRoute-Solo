@@ -1,0 +1,13 @@
+# Changelog
+
+## [1.0.13] - 2026-12-08
+
+### English
+
+- Replaced the browser's built-in alert dialogs on the options page: form validation errors now appear inside the add/edit dialog, and import failures use the extension's own modal.
+- When no service is registered yet, the popup's empty state now offers a button that opens Settings.
+
+### 日本語
+
+- 設定画面のブラウザ標準の警告ダイアログを置き換えました。入力チェックのエラーは追加・編集ダイアログ内に表示し、インポート失敗は自前モーダルで知らせます。
+- 監視対象が未登録のとき、ポップアップの空状態に設定画面を開くボタンを表示するようにしました。

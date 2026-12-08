@@ -249,6 +249,9 @@
   "closeButton": {
     "message": "閉じる"
   },
+  "openSettings": {
+    "message": "設定を開く"
+  },
   "soloCategoryProductivity": {
     "message": "作業効率化"
   },

@@ -41,7 +41,14 @@ async function renderServices() {
   if (services.length === 0) {
     container.innerHTML = `<div class="empty-state">${escapeHtml(
       chrome.i18n.getMessage("emptyServicesLine1"),
-    )}<br>${escapeHtml(chrome.i18n.getMessage("emptyServicesLine2"))}</div>`;
+    )}<br>${escapeHtml(chrome.i18n.getMessage("emptyServicesLine2"))}<br><button id="empty-open-settings" class="empty-settings-btn">${escapeHtml(
+      chrome.i18n.getMessage("openSettings"),
+    )}</button></div>`;
+    document
+      .getElementById("empty-open-settings")
+      .addEventListener("click", () => {
+        chrome.runtime.openOptionsPage();
+      });
     return;
   }
 

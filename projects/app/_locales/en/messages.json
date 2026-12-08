@@ -249,6 +249,9 @@
   "closeButton": {
     "message": "Close"
   },
+  "openSettings": {
+    "message": "Open Settings"
+  },
   "soloCategoryProductivity": {
     "message": "Productivity"
   },
