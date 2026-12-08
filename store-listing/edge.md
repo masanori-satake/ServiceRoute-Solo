@@ -30,7 +30,6 @@ Check if web services & endpoints are up or failing. Lightweight, privacy-first,
 
 # ServiceRoute-Solo - Quick Web Service Status & Route Checker
 
-
 > A lightweight, privacy-first Chrome extension to instantly monitor web service status, track connectivity routes, and detect downtime right from your browser.
 
 ## Overview
@@ -137,7 +136,7 @@ Modern software development and daily workflows rely on dozens of internal and c
 - データ収集: なし。設定とデータは端末内（chrome.storage.local）に保存し、開発者のサーバーへ送信しません。
 - リモートコード: 使用しません。
 - 権限: storage, idle, alarms
-- ホスト権限: http://*/*, https://*/*
+- ホスト権限: http://_/_, https://_/_
 
 ## 提出時チェック
 
