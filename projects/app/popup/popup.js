@@ -39,8 +39,9 @@ async function renderServices() {
   const container = document.getElementById("service-container");
 
   if (services.length === 0) {
-    container.innerHTML =
-      '<div class="empty-state">サービスが登録されていません。<br>設定から追加してください。</div>';
+    container.innerHTML = `<div class="empty-state">${escapeHtml(
+      chrome.i18n.getMessage("emptyServicesLine1"),
+    )}<br>${escapeHtml(chrome.i18n.getMessage("emptyServicesLine2"))}</div>`;
     return;
   }
 
@@ -51,7 +52,10 @@ async function renderServices() {
   services.forEach((service) => {
     const li = document.createElement("li");
     li.className = "service-item";
-    li.title = `${service.name} (${service.url}) を開く`;
+    li.title = chrome.i18n.getMessage("openServiceTitle", [
+      service.name,
+      service.url,
+    ]);
     li.tabIndex = 0;
     li.setAttribute("role", "button");
 
@@ -75,8 +79,8 @@ async function renderServices() {
       <div class="service-info">
         <span class="service-name">${escapeHtml(service.name)}</span>
         <span class="service-status-msg">
-          ${escapeHtml(service.message)}
-          ${duration ? `<span class="failure-duration">(${duration}前から)</span>` : ""}
+          ${escapeHtml(getServiceMessage(service))}
+          ${duration ? `<span class="failure-duration">${escapeHtml(chrome.i18n.getMessage("failureSince", [duration]))}</span>` : ""}
         </span>
       </div>
       <div class="last-check-container">
@@ -131,11 +135,28 @@ function calculateDuration(timestamp) {
   const diffMs = Date.now() - timestamp;
   const diffMins = Math.floor(diffMs / (1000 * 60));
 
-  if (diffMins < 1) return "数秒";
-  if (diffMins < 60) return `${diffMins}分`;
+  if (diffMins < 1) return chrome.i18n.getMessage("durationSeconds");
+  if (diffMins < 60)
+    return chrome.i18n.getMessage("durationMinutes", [String(diffMins)]);
 
   const diffHours = Math.floor(diffMins / 60);
-  return `${diffHours}時間`;
+  return chrome.i18n.getMessage("durationHours", [String(diffHours)]);
+}
+
+/**
+ * Resolves the localized status message. Services stored by older
+ * versions only have a Japanese `message`; it is shown as-is until the
+ * next check rewrites it with a messageKey.
+ */
+function getServiceMessage(service) {
+  if (service.messageKey) {
+    const localized = chrome.i18n.getMessage(
+      service.messageKey,
+      service.messageParams || [],
+    );
+    if (localized) return localized;
+  }
+  return service.message || "";
 }
 
 function escapeHtml(str) {

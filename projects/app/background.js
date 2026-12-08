@@ -146,32 +146,32 @@ async function checkService(service) {
     if (response.redirected) {
       if (loginKeyword && response.url.includes(loginKeyword)) {
         newState.status = "🟡";
-        newState.message = "要ログイン（CAPTCHA等）";
+        setStatusMessage(newState, "statusLoginRequired");
       } else {
         newState.status = "🔄";
-        newState.message = "リダイレクト検知";
+        setStatusMessage(newState, "statusRedirectDetected");
         newState.redirectTarget = response.url;
       }
       newState.failureSince = null;
     } else if (response.status >= 200 && response.status < 300) {
       newState.status = "🟢";
-      newState.message = "正常稼働中";
+      setStatusMessage(newState, "statusOperational");
       newState.failureSince = null;
     } else if (response.status === 401 || response.status === 403) {
       newState.status = "🚫";
-      newState.message = "認証・権限エラー";
+      setStatusMessage(newState, "statusAuthError");
       newState.failureSince = newState.failureSince || Date.now();
     } else if (response.status === 429) {
       newState.status = "🐢";
-      newState.message = "接続一時制限中";
+      setStatusMessage(newState, "statusRateLimited");
       newState.failureSince = newState.failureSince || Date.now();
     } else if (response.status >= 500) {
       newState.status = "❌";
-      newState.message = "サーバー障害";
+      setStatusMessage(newState, "statusServerError");
       newState.failureSince = newState.failureSince || Date.now();
     } else {
       newState.status = "⚠️";
-      newState.message = `HTTP ${response.status}`;
+      setStatusMessage(newState, "statusHttp", [String(response.status)]);
       newState.failureSince = newState.failureSince || Date.now();
     }
   } catch (error) {
@@ -190,7 +190,7 @@ async function checkService(service) {
       ) {
         const location = redirectCheck.headers.get("location");
         newState.status = "🔄";
-        newState.message = "リダイレクト検知";
+        setStatusMessage(newState, "statusRedirectDetected");
         if (location) {
           newState.redirectTarget = new URL(location, url).href;
         }
@@ -202,12 +202,23 @@ async function checkService(service) {
       // Ignore secondary error
     }
     newState.status = "❌";
-    newState.message = "ネットワークエラー（プロキシ等）";
+    setStatusMessage(newState, "statusNetworkError");
     newState.failureSince = newState.failureSince || Date.now();
   }
 
   newState.lastCheck = Date.now();
   return newState;
+}
+
+/**
+ * Stores the status message as an i18n key (resolved in the UI language
+ * at display time) plus the already-localized text for backward
+ * compatibility with exports and older stored data.
+ */
+function setStatusMessage(state, messageKey, messageParams = []) {
+  state.messageKey = messageKey;
+  state.messageParams = messageParams;
+  state.message = chrome.i18n.getMessage(messageKey, messageParams);
 }
 
 /**

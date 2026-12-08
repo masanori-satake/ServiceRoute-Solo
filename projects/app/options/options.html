@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ja">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ServiceRoute-Solo 設定</title>
+    <title data-i18n="optionsTitle">ServiceRoute-Solo 設定</title>
     <style>
       @font-face {
         font-family: "Material Symbols Outlined";
@@ -475,12 +475,13 @@
   <body>
     <div class="container">
       <div class="page-header">
-        <h1>ServiceRoute-Solo 設定</h1>
+        <h1 data-i18n="optionsTitle">ServiceRoute-Solo 設定</h1>
         <button
           id="solo-btn"
           class="btn-icon"
           title="Solo/Duoシリーズ"
           aria-label="Solo/Duoシリーズ"
+          data-i18n-title="soloSeriesTitle"
         >
           <span class="material-symbols-outlined">extension</span>
         </button>
@@ -488,15 +489,15 @@
 
       <section id="monitoring-hours">
         <div class="section-header">
-          <h2>監視時間設定</h2>
+          <h2 data-i18n="monitoringHoursTitle">監視時間設定</h2>
         </div>
         <div class="row">
           <div class="form-group-horizontal">
-            <label for="start-time">開始</label>
+            <label for="start-time" data-i18n="startLabel">開始</label>
             <input type="time" id="start-time" value="00:00" />
           </div>
           <div class="form-group-horizontal">
-            <label for="end-time">終了</label>
+            <label for="end-time" data-i18n="endLabel">終了</label>
             <input type="time" id="end-time" value="00:00" />
           </div>
         </div>
@@ -510,15 +511,20 @@
             "
           >
             <input type="checkbox" id="weekends-off" />
-            土日はチェックしない
+            <span data-i18n="weekendsOffLabel">土日はチェックしない</span>
           </label>
         </div>
       </section>
 
       <section id="services">
         <div class="section-header">
-          <h2>監視対象サービス</h2>
-          <button id="add-service-btn" class="btn-icon" title="サービスを追加">
+          <h2 data-i18n="servicesTitle">監視対象サービス</h2>
+          <button
+            id="add-service-btn"
+            class="btn-icon"
+            title="サービスを追加"
+            data-i18n-title="addServiceTitle"
+          >
             <span class="material-symbols-outlined">add</span>
           </button>
         </div>
@@ -529,10 +535,10 @@
 
       <section id="export-import">
         <div class="section-header">
-          <h2>エクスポート/インポート</h2>
+          <h2 data-i18n="exportImportTitle">エクスポート/インポート</h2>
         </div>
         <div class="form-group">
-          <label>インポート設定:</label>
+          <label data-i18n="importModeLabel">インポート設定:</label>
           <div style="display: flex; gap: 16px; margin-top: 8px">
             <label
               style="
@@ -544,7 +550,7 @@
               "
             >
               <input type="radio" name="import-mode" value="append" checked />
-              追記
+              <span data-i18n="importAppendLabel">追記</span>
             </label>
             <label
               style="
@@ -556,7 +562,7 @@
               "
             >
               <input type="radio" name="import-mode" value="overwrite" />
-              上書き
+              <span data-i18n="importOverwriteLabel">上書き</span>
             </label>
           </div>
         </div>
@@ -567,7 +573,7 @@
               style="font-size: 20px; margin-right: 8px"
               >download</span
             >
-            エクスポート
+            <span data-i18n="exportButton">エクスポート</span>
           </button>
           <button id="import-btn" class="btn-outlined">
             <span
@@ -575,7 +581,7 @@
               style="font-size: 20px; margin-right: 8px"
               >upload</span
             >
-            インポート
+            <span data-i18n="importButton">インポート</span>
           </button>
           <input
             type="file"
@@ -588,14 +594,14 @@
 
       <section class="legend-section">
         <div class="section-header">
-          <h2>ステータス凡例</h2>
+          <h2 data-i18n="legendTitle">ステータス凡例</h2>
         </div>
         <table class="legend-table">
           <thead>
             <tr>
-              <th>シンボル</th>
-              <th>状態</th>
-              <th>説明</th>
+              <th data-i18n="legendSymbol">シンボル</th>
+              <th data-i18n="legendStatus">状態</th>
+              <th data-i18n="legendDescription">説明</th>
             </tr>
           </thead>
           <tbody>
@@ -605,8 +611,8 @@
                   >check_circle</span
                 >
               </td>
-              <td>正常稼働</td>
-              <td>サービスは正常に動作しています。</td>
+              <td data-i18n="legendOkStatus">正常稼働</td>
+              <td data-i18n="legendOkDesc">サービスは正常に動作しています。</td>
             </tr>
             <tr>
               <td>
@@ -614,8 +620,10 @@
                   >login</span
                 >
               </td>
-              <td>要ログイン</td>
-              <td>SSOやログイン画面にリダイレクトされました。</td>
+              <td data-i18n="legendLoginStatus">要ログイン</td>
+              <td data-i18n="legendLoginDesc">
+                SSOやログイン画面にリダイレクトされました。
+              </td>
             </tr>
             <tr>
               <td>
@@ -623,8 +631,10 @@
                   >warning</span
                 >
               </td>
-              <td>注意</td>
-              <td>通常とは異なるHTTPステータスを検知しました。</td>
+              <td data-i18n="legendWarningStatus">注意</td>
+              <td data-i18n="legendWarningDesc">
+                通常とは異なるHTTPステータスを検知しました。
+              </td>
             </tr>
             <tr>
               <td>
@@ -632,8 +642,10 @@
                   >error</span
                 >
               </td>
-              <td>障害発生中</td>
-              <td>サーバーエラーや接続不可の状態です。</td>
+              <td data-i18n="legendErrorStatus">障害発生中</td>
+              <td data-i18n="legendErrorDesc">
+                サーバーエラーや接続不可の状態です。
+              </td>
             </tr>
             <tr>
               <td>
@@ -641,15 +653,19 @@
                   >no_accounts</span
                 >
               </td>
-              <td>認証・権限エラー</td>
-              <td>401/403エラーが発生しました。設定を確認してください。</td>
+              <td data-i18n="statusAuthError">認証・権限エラー</td>
+              <td data-i18n="legendAuthDesc">
+                401/403エラーが発生しました。設定を確認してください。
+              </td>
             </tr>
             <tr>
               <td>
                 <span class="material-symbols-outlined status-slow">speed</span>
               </td>
-              <td>接続制限</td>
-              <td>429 Too Many Requests が発生しています。</td>
+              <td data-i18n="legendRateLimitedStatus">接続制限</td>
+              <td data-i18n="legendRateLimitedDesc">
+                429 Too Many Requests が発生しています。
+              </td>
             </tr>
             <tr>
               <td>
@@ -659,9 +675,11 @@
                   >sync_alt</span
                 >
               </td>
-              <td>リダイレクト検知</td>
+              <td data-i18n="statusRedirectDetected">リダイレクト検知</td>
               <td>
-                URLのリダイレクトを検知しました。監視URLを更新することを検討してください。
+                <span data-i18n="legendRedirectDesc"
+                  >URLのリダイレクトを検知しました。監視URLを更新することを検討してください。</span
+                >
               </td>
             </tr>
             <tr>
@@ -670,8 +688,10 @@
                   >bedtime</span
                 >
               </td>
-              <td>監視時間外</td>
-              <td>設定された監視時間外のため停止中です。</td>
+              <td data-i18n="legendOffHoursStatus">監視時間外</td>
+              <td data-i18n="legendOffHoursDesc">
+                設定された監視時間外のため停止中です。
+              </td>
             </tr>
           </tbody>
         </table>
@@ -681,7 +701,13 @@
     <!-- Add/Edit Service Modal -->
     <div id="add-modal" class="modal-overlay">
       <div class="modal">
-        <h3 id="modal-title" class="modal-title">サービスの追加</h3>
+        <h3
+          id="modal-title"
+          class="modal-title"
+          data-i18n="addServiceModalTitle"
+        >
+          サービスの追加
+        </h3>
         <div
           id="modal-message"
           style="
@@ -692,8 +718,13 @@
           "
         ></div>
         <div class="form-group">
-          <label for="name">サービス名</label>
-          <input type="text" id="name" placeholder="例: メインサービス" />
+          <label for="name" data-i18n="serviceNameLabel">サービス名</label>
+          <input
+            type="text"
+            id="name"
+            placeholder="例: メインサービス"
+            data-i18n-placeholder="serviceNamePlaceholder"
+          />
         </div>
         <div class="form-group">
           <label for="url">URL</label>
@@ -703,7 +734,9 @@
           id="redirect-suggestion"
           style="margin-bottom: 20px; display: none"
         >
-          <label style="color: var(--md-sys-color-primary); font-weight: 500"
+          <label
+            style="color: var(--md-sys-color-primary); font-weight: 500"
+            data-i18n="redirectDetectedLabel"
             >リダイレクト先を検知しました:</label
           >
           <div
@@ -725,18 +758,27 @@
               class="btn-outlined"
               style="padding: 6px 12px; font-size: 12px"
             >
-              反映
+              <span data-i18n="applyRedirectButton">反映</span>
             </button>
           </div>
         </div>
         <div class="form-group">
-          <label for="loginKeyword">認証切れ検知キーワード（任意）</label>
-          <input type="text" id="loginKeyword" placeholder="例: login" />
+          <label for="loginKeyword" data-i18n="loginKeywordLabel"
+            >認証切れ検知キーワード（任意）</label
+          >
+          <input
+            type="text"
+            id="loginKeyword"
+            placeholder="例: login"
+            data-i18n-placeholder="loginKeywordPlaceholder"
+          />
         </div>
         <div class="modal-actions">
-          <button id="cancel-add" class="btn-text">キャンセル</button>
+          <button id="cancel-add" class="btn-text" data-i18n="cancelButton">
+            キャンセル
+          </button>
           <button id="save-service" class="btn-primary">
-            追加して権限を承認
+            <span data-i18n="addAndApproveButton">追加して権限を承認</span>
           </button>
         </div>
       </div>
@@ -745,12 +787,18 @@
     <!-- Import Confirm Modal -->
     <div id="import-confirm-modal" class="modal-overlay">
       <div class="modal">
-        <h3 class="modal-title">設定をインポートしますか？</h3>
+        <h3 class="modal-title" data-i18n="importConfirmTitle">
+          設定をインポートしますか？
+        </h3>
         <p id="import-confirm-message"></p>
         <div class="modal-actions">
-          <button id="cancel-import" class="btn-text">キャンセル</button>
+          <button id="cancel-import" class="btn-text" data-i18n="cancelButton">
+            キャンセル
+          </button>
           <button id="confirm-import" class="btn-primary">
-            インポートして権限を承認
+            <span data-i18n="importAndApproveButton"
+              >インポートして権限を承認</span
+            >
           </button>
         </div>
       </div>
@@ -759,19 +807,26 @@
     <!-- Delete Confirm Modal -->
     <div id="delete-modal" class="modal-overlay">
       <div class="modal">
-        <h3 class="modal-title">サービスを削除しますか？</h3>
+        <h3 class="modal-title" data-i18n="deleteConfirmTitle">
+          サービスを削除しますか？
+        </h3>
         <p>
-          このサービス「<span id="delete-service-name"></span
-          >」の監視設定を削除します。この操作は取り消せません。
+          <span data-i18n="deleteConfirmPrefix">このサービス「</span
+          ><span id="delete-service-name"></span
+          ><span data-i18n="deleteConfirmSuffix"
+            >」の監視設定を削除します。この操作は取り消せません。</span
+          >
         </p>
         <div class="modal-actions">
-          <button id="cancel-delete" class="btn-text">キャンセル</button>
+          <button id="cancel-delete" class="btn-text" data-i18n="cancelButton">
+            キャンセル
+          </button>
           <button
             id="confirm-delete"
             class="btn-primary"
             style="background-color: var(--md-sys-color-error)"
           >
-            削除する
+            <span data-i18n="deleteButton">削除する</span>
           </button>
         </div>
       </div>
@@ -780,9 +835,13 @@
     <!-- Solo/Duo Modal -->
     <div id="solo-modal" class="modal-overlay">
       <div class="modal modal-wide">
-        <h3 class="modal-title">Solo/Duoシリーズ</h3>
+        <h3 class="modal-title" data-i18n="soloSeriesTitle">
+          Solo/Duoシリーズ
+        </h3>
         <div class="solo-category">
-          <div class="solo-category-title">作業効率化</div>
+          <div class="solo-category-title" data-i18n="soloCategoryProductivity">
+            作業効率化
+          </div>
           <div class="solo-badge-list">
             <div class="solo-store-row">
               <span class="solo-store-name">QuickLog-Solo</span>
@@ -895,7 +954,12 @@
           </div>
         </div>
         <div class="solo-category">
-          <div class="solo-category-title">会議/授業支援</div>
+          <div
+            class="solo-category-title"
+            data-i18n="soloCategoryEducationMeeting"
+          >
+            会議/授業支援
+          </div>
           <div class="solo-badge-list">
             <div class="solo-store-row">
               <span class="solo-store-name">OmniView-Solo</span>
@@ -927,7 +991,9 @@
           </div>
         </div>
         <div class="solo-category">
-          <div class="solo-category-title">開発者向け</div>
+          <div class="solo-category-title" data-i18n="soloCategoryDeveloper">
+            開発者向け
+          </div>
           <div class="solo-badge-list">
             <div class="solo-store-row">
               <span class="solo-store-name">Issues-Solo</span>
@@ -962,10 +1028,14 @@
                 <span
                   class="solo-store-icon solo-store-icon--unavailable"
                   title="Chrome Web Store: 未公開"
+                  data-i18n-title="storeUnpublishedTitle"
                   aria-label="ActionsBoard-Solo - Chrome Web Store: 未公開"
+                  data-i18n-aria-label="storeUnpublishedAria"
+                  data-i18n-arg="ActionsBoard-Solo"
                   ><img
                     src="../assets/badges/store/chrome-web-store.svg"
                     alt="Chrome Web Store: 未公開"
+                    data-i18n-alt="storeUnpublishedTitle"
                 /></span>
                 <a
                   class="solo-store-icon"
@@ -986,10 +1056,14 @@
                 <span
                   class="solo-store-icon solo-store-icon--unavailable"
                   title="Chrome Web Store: 未公開"
+                  data-i18n-title="storeUnpublishedTitle"
                   aria-label="ServiceRoute-Solo - Chrome Web Store: 未公開"
+                  data-i18n-aria-label="storeUnpublishedAria"
+                  data-i18n-arg="ServiceRoute-Solo"
                   ><img
                     src="../assets/badges/store/chrome-web-store.svg"
                     alt="Chrome Web Store: 未公開"
+                    data-i18n-alt="storeUnpublishedTitle"
                 /></span>
                 <a
                   class="solo-store-icon"
@@ -1034,7 +1108,9 @@
           </div>
         </div>
         <div class="solo-category">
-          <div class="solo-category-title">エディタ拡張</div>
+          <div class="solo-category-title" data-i18n="soloCategoryEditor">
+            エディタ拡張
+          </div>
           <div class="solo-badge-list">
             <a
               href="https://marketplace.visualstudio.com/publishers/masanori-satake"
@@ -1059,7 +1135,13 @@
           </div>
         </div>
         <div class="modal-actions">
-          <button id="close-solo-modal" class="btn-text">閉じる</button>
+          <button
+            id="close-solo-modal"
+            class="btn-text"
+            data-i18n="closeButton"
+          >
+            閉じる
+          </button>
         </div>
       </div>
     </div>
@@ -1067,6 +1149,7 @@
     <!-- Snackbar -->
     <div id="snackbar"></div>
 
+    <script src="../i18n.js"></script>
     <script src="options.js"></script>
   </body>
 </html>
