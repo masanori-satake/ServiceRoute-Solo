@@ -1,6 +1,6 @@
 # ServiceRoute-Solo - Quick Web Service Status & Route Checker
 
-[![version](https://img.shields.io/badge/version-1.0.13-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.0.14-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/gkgjpkhcpijhdcaledmhggcceigkgoja?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/serviceroute-solo/gkgjpkhcpijhdcaledmhggcceigkgoja)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
@@ -105,3 +105,5 @@ Modern software development and daily workflows rely on dozens of internal and c
 ---
 
 © 2026 Masanori SATAKE
+
+ストア掲載文の正本: [store-listing/](store-listing/)
