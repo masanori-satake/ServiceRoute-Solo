@@ -1,5 +1,5 @@
 /**
- * ServiceRoute-Solo: options.js
+ * ServiceRoute-Duo: options.js
  * Handles service management (add, delete, reorder) and monitoring time settings.
  */
 

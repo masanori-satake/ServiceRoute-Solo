@@ -1,11 +1,11 @@
 {
   "appDesc": {
     "description": "Description of the extension shown in the browser and the store",
-    "message": "常用Webサービスの稼働状態と経路を確認できる、軽量・プライバシー重視のステータスモニター。完全ローカル。"
+    "message": "常用Webサービスの稼働状態と経路を確認できる、軽量・プライバシー重視のステータスモニター。中継サーバーなし。確認はブラウザから直接行います。"
   },
   "appName": {
     "description": "Name of the extension shown in the browser and the store",
-    "message": "ServiceRoute-Solo - 常用Webサービス稼働＆ネットワーク経路チェッカー"
+    "message": "ServiceRoute-Duo - 常用Webサービス稼働＆ネットワーク経路チェッカー"
   },
   "short_name": {
     "description": "Short name of the extension",
@@ -97,7 +97,7 @@
     }
   },
   "optionsTitle": {
-    "message": "ServiceRoute-Solo 設定"
+    "message": "ServiceRoute-Duo 設定"
   },
   "soloSeriesTitle": {
     "message": "Solo/Duoシリーズ"

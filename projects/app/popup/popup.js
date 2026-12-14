@@ -1,5 +1,5 @@
 /**
- * ServiceRoute-Solo: popup.js
+ * ServiceRoute-Duo: popup.js
  * Visualizes service status and handles manual re-check.
  */
 
