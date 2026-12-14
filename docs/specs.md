@@ -1,8 +1,8 @@
-# 汎用サービス・経路チェッカー拡張機能「ServiceRoute-Solo」基本設計・仕様書
+# 汎用サービス・経路チェッカー拡張機能「ServiceRoute-Duo」基本設計・仕様書
 
 ## 1. 概要
 
-「ServiceRoute-Solo」は、ブラウザから社内外の各種Webサービス（Jira, Confluenceなどのオンプレミス/データセンター版、またはパブリッククラウドサービス）への可用性と接続経路を、ユーザー視点で監視・特定するためのChrome拡張機能である。
+「ServiceRoute-Duo」は、ブラウザから社内外の各種Webサービス（Jira, Confluenceなどのオンプレミス/データセンター版、またはパブリッククラウドサービス）への可用性と接続経路を、ユーザー視点で監視・特定するためのChrome拡張機能である。
 
 外部の監視サーバーを一切介さず、ユーザーのブラウザコンテキスト（Cookie/セッション）を利用してローカルスタンドアロンで動作し、インフラ負荷の軽減とユーザーの自己解決の促進を両立する。
 
@@ -111,8 +111,8 @@ Julesがコードを生成する際の技術的アプローチ、および具体
 ```json
 {
   "manifest_version": 3,
-  "name": "ServiceRoute-Solo",
-  "version": "1.0.16",
+  "name": "ServiceRoute-Duo",
+  "version": "1.0.17",
   "permissions": ["storage", "idle"],
   "optional_host_permissions": ["http://*/*", "https://*/*"],
   "background": {

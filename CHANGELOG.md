@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.17] - 2026-12-14
+
+### English
+
+- Renamed the extension from ServiceRoute-Solo to ServiceRoute-Duo: this extension connects to the services the user registers, so it does not fit the Solo series promise of not connecting to anything. Display names, documentation, and store listing text were updated; the extension ID, stored settings, and repository name are unchanged, and there is no behaviour change. Store submission is pending a separate decision.
+
+### 日本語
+
+- 拡張機能名を ServiceRoute-Solo から ServiceRoute-Duo へ改名しました。ユーザーが登録したサービスへ接続する拡張であり、「つながない」という Solo シリーズの約束に合わないためです。表示名・文書・ストア掲載文を更新し、拡張ID・保存済み設定・リポジトリ名は変更していません。動作の変更はなく、ストアへの提出は別途判断します。
+
 ## [1.0.16] - 2026-12-09
 
 ### English

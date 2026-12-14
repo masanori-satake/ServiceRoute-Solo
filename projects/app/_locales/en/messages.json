@@ -5,7 +5,7 @@
   },
   "appName": {
     "description": "Name of the extension shown in the browser and the store",
-    "message": "ServiceRoute-Solo - Status & Route Checker"
+    "message": "ServiceRoute-Duo - Status & Route Checker"
   },
   "short_name": {
     "description": "Short name of the extension",
@@ -97,7 +97,7 @@
     }
   },
   "optionsTitle": {
-    "message": "ServiceRoute-Solo Settings"
+    "message": "ServiceRoute-Duo Settings"
   },
   "soloSeriesTitle": {
     "message": "Solo/Duo Series"

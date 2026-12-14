@@ -1,4 +1,4 @@
-# ServiceRoute-Solo ストア掲載文正本（Microsoft Edge Add-ons）
+# ServiceRoute-Duo ストア掲載文正本（Microsoft Edge Add-ons）
 
 > READMEと `_locales` から起こしたもので、2026-12-09 にストア側の現行文と照合済みです。
 > **照合結果: この詳細説明は README 転記で、Edge の現行掲載文とは別物です。**
@@ -14,10 +14,12 @@
 
 ## 名前
 
-- English: ServiceRoute-Solo - Status & Route Checker
-- 日本語: ServiceRoute-Solo - 常用Webサービス稼働＆ネットワーク経路チェッカー
+- English: ServiceRoute-Duo - Status & Route Checker
+- 日本語: ServiceRoute-Duo - 常用Webサービス稼働＆ネットワーク経路チェッカー
 
 ## 短い説明（_locales と一致）
+
+> **判断待ち（2026-12-14 改名準備）:** 短い説明末尾の「Fully local / 完全ローカル」は、外とつながるため Duo へ改名する理由と矛盾する可能性があります。文面は未変更で、提出前に判断が必要です（`_locales` の説明文も同じ文言）。
 
 English:
 
@@ -33,7 +35,7 @@ Check if web services & endpoints are up or failing. Lightweight, privacy-first,
 
 ## 詳細説明（READMEから起こしたもの）
 
-# ServiceRoute-Solo - Quick Web Service Status & Route Checker
+# ServiceRoute-Duo - Quick Web Service Status & Route Checker
 
 > A lightweight, privacy-first Chrome extension to instantly monitor web service status, track connectivity routes, and detect downtime right from your browser.
 
@@ -41,7 +43,7 @@ Check if web services & endpoints are up or failing. Lightweight, privacy-first,
 
 Modern software development and daily workflows rely on dozens of internal and cloud web services. When an endpoint stops responding, identifying whether the root cause is a server outage, proxy failure, dropped SSO session, or local network disruption can be frustrating and time-consuming.
 
-**ServiceRoute-Solo** solves this by delivering an instant, 100% local status monitor and route checker right inside your browser. By utilizing your active browser session context without relying on third-party servers, it helps developers and IT teams troubleshoot connectivity issues in seconds.
+**ServiceRoute-Duo** solves this by delivering an instant, 100% local status monitor and route checker right inside your browser. By utilizing your active browser session context without relying on third-party servers, it helps developers and IT teams troubleshoot connectivity issues in seconds.
 
 ## Key Features
 
@@ -82,7 +84,7 @@ Modern software development and daily workflows rely on dozens of internal and c
 
 ### タイトル
 
-`ServiceRoute-Solo - 常用Webサービス稼働＆ネットワーク経路チェッカー`
+`ServiceRoute-Duo - 常用Webサービス稼働＆ネットワーク経路チェッカー`
 
 ### 概要
 

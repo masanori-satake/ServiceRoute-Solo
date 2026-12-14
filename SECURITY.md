@@ -34,7 +34,7 @@ This project prioritizes user privacy and security through the following archite
 
 ### 1. Local-Only Architecture / 完全ローカル動作
 
-ServiceRoute-Solo operates entirely within your browser. All monitoring targets and status data are stored in `chrome.storage.local` on your device. No data is sent to external servers, ensuring your configuration remains private.
+ServiceRoute-Duo operates entirely within your browser. All monitoring targets and status data are stored in `chrome.storage.local` on your device. No data is sent to external servers, ensuring your configuration remains private.
 本拡張機能はブラウザ内で完結して動作します。すべての監視対象設定やステータスデータはデバイス上の `chrome.storage.local` に保存され、外部サーバーへの通信は一切行われません。
 
 ### 2. Vanilla JS (Zero Dependencies) / Vanilla JS の採用

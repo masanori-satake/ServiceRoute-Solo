@@ -1,10 +1,10 @@
 const i18n = {
   ja: {
-    title: "ServiceRoute-Solo - サービス稼働状況チェッカー",
+    title: "ServiceRoute-Duo - サービス稼働状況チェッカー",
     subtitle: "ユーザー視点のサービス稼働状況＆接続経路チェッカー",
     about_title: "プロジェクト概要",
     about_p1:
-      "ServiceRoute-Soloは、ブラウザから社内外の各種Webサービスへの可用性と接続経路を、ユーザー視点で監視・特定するためのChrome拡張機能です。",
+      "ServiceRoute-Duoは、ブラウザから社内外の各種Webサービスへの可用性と接続経路を、ユーザー視点で監視・特定するためのChrome拡張機能です。",
     about_p2:
       "「サービスにアクセスできない」とき、それがサーバー側の障害なのか、プロキシの設定ミスなのか、あるいは単なるセッション切れ（認証エラー）なのかを、ユーザーの手元で即座に切り分けます。",
     features_title: "主な特徴",
@@ -31,7 +31,7 @@ const i18n = {
     nav_privacy: "プライバシー",
     privacy_title: "プライバシーポリシー",
     privacy_intro:
-      "ServiceRoute-Solo（以下「本拡張機能」）は、ユーザーのプライバシーを最優先に設計されています。",
+      "ServiceRoute-Duo（以下「本拡張機能」）は、ユーザーのプライバシーを最優先に設計されています。",
     privacy_h1: "1. データの収集と利用",
     privacy_p1:
       "本拡張機能は、ユーザーが設定した監視対象URLの稼働状況を確認するために、対象URLへのリクエスト（fetch）を行いますが、その結果やユーザーの設定内容を外部のサーバーに送信することはありません。すべてのデータはユーザーのブラウザ内（chrome.storage.local）でのみ保存・利用されます。",
@@ -45,7 +45,7 @@ const i18n = {
     privacy_p4:
       "本拡張機能の利用により生じたいかなる損害についても、開発者は一切の責任を負いません。自己責任でご利用ください。",
     back_home: "ホームに戻る",
-    usage_title: "ServiceRoute-Solo の使いかた",
+    usage_title: "ServiceRoute-Duo の使いかた",
     usage_step1_t: "1. サービスの追加",
     usage_step1_p:
       "拡張機能のオプション画面を開き、「サービス名」と監視したい「URL」を入力して追加ボタンを押します。",
@@ -60,12 +60,12 @@ const i18n = {
       "オプション画面の「監視時間設定」から、自動チェックを行う時間帯や曜日を指定できます。業務時間外はチェックを停止してバッテリーや通信量を節約します。",
   },
   en: {
-    title: "ServiceRoute-Solo - Service Availability Checker",
+    title: "ServiceRoute-Duo - Service Availability Checker",
     subtitle:
       "User-centric service availability and connectivity route checker",
     about_title: "Project Overview",
     about_p1:
-      "ServiceRoute-Solo is a Chrome extension for monitoring and identifying the availability and connectivity routes to various internal and external web services from the user's perspective.",
+      "ServiceRoute-Duo is a Chrome extension for monitoring and identifying the availability and connectivity routes to various internal and external web services from the user's perspective.",
     about_p2:
       "When you 'cannot access a service', it immediately determines whether it is a server-side failure, a proxy misconfiguration, or a simple session timeout (authentication error) right at the user's fingertips.",
     features_title: "Key Features",
@@ -92,7 +92,7 @@ const i18n = {
     nav_privacy: "Privacy",
     privacy_title: "Privacy Policy",
     privacy_intro:
-      'ServiceRoute-Solo (hereinafter referred to as "this extension") is designed with user privacy as the top priority.',
+      'ServiceRoute-Duo (hereinafter referred to as "this extension") is designed with user privacy as the top priority.',
     privacy_h1: "1. Data Collection and Use",
     privacy_p1:
       "This extension performs requests (fetch) to monitored URLs to check their status. However, it does not send the results or user settings to any external servers. All data is stored and used only within the user's browser (chrome.storage.local).",
@@ -106,7 +106,7 @@ const i18n = {
     privacy_p4:
       "The developer shall not be liable for any damages arising from the use of this extension. Use at your own risk.",
     back_home: "Back to Home",
-    usage_title: "How to Use ServiceRoute-Solo",
+    usage_title: "How to Use ServiceRoute-Duo",
     usage_step1_t: "1. Adding a Service",
     usage_step1_p:
       'Open the extension\'s options page, enter the "Service Name" and the "URL" you want to monitor, and click the add button.',

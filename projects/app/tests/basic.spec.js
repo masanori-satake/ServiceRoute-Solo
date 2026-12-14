@@ -28,8 +28,8 @@ test.describe("Background Script Initialization", () => {
 
     expect(enMessages.short_name.message).toBe("ServiceRoute");
     expect(jaMessages.short_name.message).toBe("ServiceRoute");
-    expect(enMessages.appName.message).toContain("ServiceRoute-Solo");
-    expect(jaMessages.appName.message).toContain("ServiceRoute-Solo");
+    expect(enMessages.appName.message).toContain("ServiceRoute-Duo");
+    expect(jaMessages.appName.message).toContain("ServiceRoute-Duo");
   });
 
   test("en/ja locale keys and placeholders should match", async () => {

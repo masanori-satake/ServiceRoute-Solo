@@ -1,6 +1,6 @@
-# ServiceRoute-Solo - Quick Web Service Status & Route Checker
+# ServiceRoute-Duo - Quick Web Service Status & Route Checker
 
-[![version](https://img.shields.io/badge/version-1.0.16-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.0.17-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/gkgjpkhcpijhdcaledmhggcceigkgoja?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/serviceroute-solo/gkgjpkhcpijhdcaledmhggcceigkgoja)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
@@ -21,7 +21,7 @@
 
 Modern software development and daily workflows rely on dozens of internal and cloud web services. When an endpoint stops responding, identifying whether the root cause is a server outage, proxy failure, dropped SSO session, or local network disruption can be frustrating and time-consuming.
 
-**ServiceRoute-Solo** solves this by delivering an instant, 100% local status monitor and route checker right inside your browser. By utilizing your active browser session context without relying on third-party servers, it helps developers and IT teams troubleshoot connectivity issues in seconds.
+**ServiceRoute-Duo** solves this by delivering an instant, 100% local status monitor and route checker right inside your browser. By utilizing your active browser session context without relying on third-party servers, it helps developers and IT teams troubleshoot connectivity issues in seconds.
 
 ## Key Features
 
@@ -74,7 +74,7 @@ This software is a personal open-source project and is provided "AS IS" without 
 
 ### タイトル
 
-`ServiceRoute-Solo - 常用Webサービス稼働＆ネットワーク経路チェッカー`
+`ServiceRoute-Duo - 常用Webサービス稼働＆ネットワーク経路チェッカー`
 
 ### 概要
 

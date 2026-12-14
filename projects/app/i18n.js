@@ -1,5 +1,5 @@
 /**
- * ServiceRoute-Solo: i18n.js
+ * ServiceRoute-Duo: i18n.js
  * Localizes static page text via chrome.i18n (data-i18n attributes),
  * following the same approach as the other Solo extensions.
  */

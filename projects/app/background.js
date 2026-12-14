@@ -1,5 +1,5 @@
 /**
- * ServiceRoute-Solo: background.js
+ * ServiceRoute-Duo: background.js
  * Centralized dispatcher using chrome.alarms for adaptive polling.
  */
 
