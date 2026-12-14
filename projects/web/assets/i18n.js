@@ -11,9 +11,9 @@ const i18n = {
     feature1_title: "障害原因の即時特定",
     feature1_p:
       "HTTPステータスやリダイレクトを解析し、問題の起点を10秒以内に特定します。",
-    feature2_title: "完全ローカル・プライバシー",
+    feature2_title: "中継サーバーなし・プライバシー",
     feature2_p:
-      "データはすべてブラウザ内に保存。外部サーバーへの送信は一切行いません。",
+      "データはすべてブラウザ内に保存。中継サーバーなし。確認はブラウザから直接行います。",
     feature3_title: "アダプティブ・ポーリング",
     feature3_p:
       "稼働状況に応じてチェック間隔を最適化。ネットワーク負荷を最小限に抑えます。",
@@ -72,9 +72,9 @@ const i18n = {
     feature1_title: "Instant Root Cause Analysis",
     feature1_p:
       "Analyzes HTTP status and redirects to identify the source of the problem within 10 seconds.",
-    feature2_title: "Fully Local & Private",
+    feature2_title: "No Relay Server & Private",
     feature2_p:
-      "All data is stored within the browser. No data is ever sent to external servers.",
+      "All data is stored within the browser. No relay server — checks run directly from your browser.",
     feature3_title: "Adaptive Polling",
     feature3_p:
       "Optimizes check intervals based on availability, minimizing network load.",

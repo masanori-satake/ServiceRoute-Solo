@@ -66,7 +66,7 @@ jobs:
 
         NOTES
 
-        - All checks run locally in the browser. The extension has no server and collects no data.
+        - All checks run directly from the browser. The extension has no relay server and collects no data.
         - After the first check it re-checks automatically every 15–30 minutes, and pauses outside the monitoring hours set on the Options page. The popup's refresh icon re-checks on demand.
       # 提出 ZIP は release-package と同じく projects/app から base 側で生成する
       package_source_dir: 'projects/app'
