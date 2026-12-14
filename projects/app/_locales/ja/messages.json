@@ -1,7 +1,7 @@
 {
   "appDesc": {
     "description": "Description of the extension shown in the browser and the store",
-    "message": "常用Webサービスの稼働状態と経路を確認できる、軽量・プライバシー重視のステータスモニター。完全ローカル。"
+    "message": "常用Webサービスの稼働状態と経路を確認できる、軽量・プライバシー重視のステータスモニター。中継サーバーなし。確認はブラウザから直接行います。"
   },
   "appName": {
     "description": "Name of the extension shown in the browser and the store",
