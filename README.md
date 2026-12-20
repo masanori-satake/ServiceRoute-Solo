@@ -1,6 +1,6 @@
 # ServiceRoute-Duo - Quick Web Service Status & Route Checker
 
-[![version](https://img.shields.io/badge/version-1.0.18-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.0.19-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/gkgjpkhcpijhdcaledmhggcceigkgoja?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/serviceroute-solo/gkgjpkhcpijhdcaledmhggcceigkgoja)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: No Relay Server](https://img.shields.io/badge/Privacy-No%20Relay%20Server-brightgreen)](https://masanori-satake.github.io/ServiceRoute-Solo/privacy.html)
@@ -35,7 +35,7 @@ Modern software development and daily workflows rely on dozens of internal and c
 
 - **Checks Run in Your Browser:** Performs all checks directly from your browser. No background tracking or analytics telemetry.
 - **Zero External Dependencies:** Built entirely with Pure Vanilla JS and native browser APIs—zero third-party libraries or external code packages.
-- **Zero Data Collection:** Your monitored URLs, check history, and credentials never leave your browser sandbox (`chrome.storage.local`).
+- **Zero Data Collection:** Your monitored URLs and check history stay in your browser (`chrome.storage.local`) and are never sent to the developer. Checks go directly from your browser to each registered service with no relay server in between; as with ordinary browsing, cookies for that service may accompany the request, and they go to that service itself.
 
 See the [Privacy Policy](https://masanori-satake.github.io/ServiceRoute-Solo/privacy.html) for details on stored data, external communication, and permissions.
 
@@ -118,7 +118,7 @@ This software is a personal open-source project and is provided "AS IS" without 
 ### プライバシーとセキュリティ
 
 - **中継サーバーなし (No Relay Server):** 本拡張機能は、設定されたターゲットURL以外への通信を一切行いません。確認はブラウザから直接行います。
-- **トラッキングなし:** アクセス解析や広告、外部サービスへのデータ送信は一切行いません。
+- **トラッキングなし:** アクセス解析や広告は行いません。確認はブラウザから登録したサービスへ直接行い、中継サーバーは経由しません。通常のブラウザアクセスと同様に、そのサービス向けのCookieがリクエストに付く場合がありますが、送り先はそのサービス自身であり、開発者のサーバーへ送られることはありません。
 - **透明性:** 外部ライブラリを一切使用しない Vanilla JS 構成。依存関係によるブラックボックスを排除しています。
 
 保存データ、外部通信、権限の詳細は[プライバシーポリシー](https://masanori-satake.github.io/ServiceRoute-Solo/privacy.html)を参照してください。
