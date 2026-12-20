@@ -1,6 +1,6 @@
 # ServiceRoute-Duo - Quick Web Service Status & Route Checker
 
-[![version](https://img.shields.io/badge/version-1.0.18-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.0.19-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/gkgjpkhcpijhdcaledmhggcceigkgoja?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/serviceroute-solo/gkgjpkhcpijhdcaledmhggcceigkgoja)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: No Relay Server](https://img.shields.io/badge/Privacy-No%20Relay%20Server-brightgreen)](https://masanori-satake.github.io/ServiceRoute-Solo/privacy.html)
