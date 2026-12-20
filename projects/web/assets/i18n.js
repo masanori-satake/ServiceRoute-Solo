@@ -29,21 +29,6 @@ const i18n = {
     nav_home: "ホーム",
     nav_usage: "使いかた",
     nav_privacy: "プライバシー",
-    privacy_title: "プライバシーポリシー",
-    privacy_intro:
-      "ServiceRoute-Duo（以下「本拡張機能」）は、ユーザーのプライバシーを最優先に設計されています。",
-    privacy_h1: "1. データの収集と利用",
-    privacy_p1:
-      "本拡張機能は、ユーザーが設定した監視対象URLの稼働状況を確認するために、対象URLへのリクエスト（fetch）を行いますが、その結果やユーザーの設定内容を外部のサーバーに送信することはありません。すべてのデータはユーザーのブラウザ内（chrome.storage.local）でのみ保存・利用されます。",
-    privacy_h2: "2. 外部通信について",
-    privacy_p2:
-      "本拡張機能は、ユーザーが明示的に設定した監視対象URL以外との通信を行いません。アクセス解析（Google Analytics等）や広告ネットワーク、クラッシュレポート送信などの外部通信も一切含まれていません。",
-    privacy_h3: "3. 権限の利用について",
-    privacy_p3:
-      "本拡張機能は、特定のドメインへのアクセス権限を動的に要求します。これらの権限は、ユーザーが指定したサービスの死活監視を行うためにのみ使用されます。",
-    privacy_h4: "4. 免責事項",
-    privacy_p4:
-      "本拡張機能の利用により生じたいかなる損害についても、開発者は一切の責任を負いません。自己責任でご利用ください。",
     back_home: "ホームに戻る",
     usage_title: "ServiceRoute-Duo の使いかた",
     usage_step1_t: "1. サービスの追加",
@@ -90,21 +75,6 @@ const i18n = {
     nav_home: "Home",
     nav_usage: "Usage",
     nav_privacy: "Privacy",
-    privacy_title: "Privacy Policy",
-    privacy_intro:
-      'ServiceRoute-Duo (hereinafter referred to as "this extension") is designed with user privacy as the top priority.',
-    privacy_h1: "1. Data Collection and Use",
-    privacy_p1:
-      "This extension performs requests (fetch) to monitored URLs to check their status. However, it does not send the results or user settings to any external servers. All data is stored and used only within the user's browser (chrome.storage.local).",
-    privacy_h2: "2. External Communication",
-    privacy_p2:
-      "This extension does not communicate with anything other than the monitored URLs explicitly set by the user. It does not include any external communication such as analytics (e.g., Google Analytics), ad networks, or crash report transmissions.",
-    privacy_h3: "3. Use of Permissions",
-    privacy_p3:
-      "This extension dynamically requests access permissions for specific domains. These permissions are used solely for monitoring the availability of the services specified by the user.",
-    privacy_h4: "4. Disclaimer",
-    privacy_p4:
-      "The developer shall not be liable for any damages arising from the use of this extension. Use at your own risk.",
     back_home: "Back to Home",
     usage_title: "How to Use ServiceRoute-Duo",
     usage_step1_t: "1. Adding a Service",

@@ -1,6 +1,6 @@
 {
   "name": "serviceroute-duo",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "description": "User-centric service availability and connectivity route checker.",
   "scripts": {
     "test": "npx playwright test projects/app/tests --output projects/app/test-results",

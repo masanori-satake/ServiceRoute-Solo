@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.18] - 2026-12-20
+
+### English
+
+- Rewrote the privacy policy page (`projects/web/privacy.html`) in the series-standard structure (basic policy, stored data, external transmission, permissions, retention and deletion, third-party provision, policy changes, contact) with the full text in English followed by Japanese, based on the actual implementation: data is stored only in `chrome.storage.local`, and the only external communication is an HTTP GET request sent directly from the browser to each user-registered URL with no relay server. The README Privacy badge now links to the published privacy policy page. No behaviour change, and no store submission for this version.
+
+### 日本語
+
+- プライバシーポリシーページ（`projects/web/privacy.html`）をシリーズ標準の節構成（基本方針、扱うデータと保存場所、外部送信、権限の利用目的、保持と削除、第三者提供、ポリシーの変更、問い合わせ）へ、英語全文→日本語全文の併記で書き換えました。内容は実態に基づき、保存先は `chrome.storage.local` のみ、外部通信は利用者が登録した URL へブラウザから直接送る HTTP GET リクエストだけ（中継サーバーなし）であることを明記しています。README の Privacy バッヂのリンク先も公開中のプライバシーポリシーページへ統一しました。動作の変更はなく、この版はストアへ提出しません。
+
 ## [1.0.17] - 2026-12-14
 
 ### English
