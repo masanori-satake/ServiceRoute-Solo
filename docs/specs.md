@@ -112,7 +112,7 @@ Julesがコードを生成する際の技術的アプローチ、および具体
 {
   "manifest_version": 3,
   "name": "ServiceRoute-Duo",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "permissions": ["storage", "idle"],
   "optional_host_permissions": ["http://*/*", "https://*/*"],
   "background": {
