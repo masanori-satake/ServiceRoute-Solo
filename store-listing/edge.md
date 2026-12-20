@@ -55,7 +55,7 @@ Modern software development and daily workflows rely on dozens of internal and c
 
 - **Checks Run in Your Browser:** Performs all checks directly from your browser. No background tracking or analytics telemetry.
 - **Zero External Dependencies:** Built entirely with Pure Vanilla JS and native browser APIs—zero third-party libraries or external code packages.
-- **Zero Data Collection:** Your monitored URLs, check history, and credentials never leave your browser sandbox (`chrome.storage.local`).
+- **Zero Data Collection:** Your monitored URLs and check history stay in your browser (`chrome.storage.local`) and are never sent to the developer. Checks go directly from your browser to each registered service with no relay server in between; as with ordinary browsing, cookies for that service may accompany the request, and they go to that service itself.
 
 ## Installation
 
@@ -121,7 +121,7 @@ Modern software development and daily workflows rely on dozens of internal and c
 ### プライバシーとセキュリティ
 
 - **中継サーバーなし (No Relay Server):** 本拡張機能は、設定されたターゲットURL以外への通信を一切行いません。確認はブラウザから直接行います。
-- **トラッキングなし:** アクセス解析や広告、外部サービスへのデータ送信は一切行いません。
+- **トラッキングなし:** アクセス解析や広告は行いません。確認はブラウザから登録したサービスへ直接行い、中継サーバーは経由しません。通常のブラウザアクセスと同様に、そのサービス向けのCookieがリクエストに付く場合がありますが、送り先はそのサービス自身であり、開発者のサーバーへ送られることはありません。
 - **透明性:** 外部ライブラリを一切使用しない Vanilla JS 構成。依存関係によるブラックボックスを排除しています。
 
 ### 免責事項

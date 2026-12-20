@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.19] - 2026-12-20
+
+### English
+
+- Corrected the privacy wording in the README and the canonical store listing text (`store-listing/chrome.md`, `store-listing/edge.md`): the previous "credentials never leave your browser" phrasing did not match the actual behaviour, where a check request sent directly from the browser to a registered service may carry that service's cookies, as with ordinary browsing. The new wording states that monitored URLs and check history stay in the browser and are never sent to the developer, that checks go directly to each registered service with no relay server, and that any cookies go to that service itself. No behaviour change. The store listing text needs to be reflected on Edge at the next submission (Chrome remains draft-only).
+
+### 日本語
+
+- READMEとストア掲載文の正本（`store-listing/chrome.md`、`store-listing/edge.md`）のプライバシーに関する文言を実態に合わせて修正しました。従来の「credentials never leave your browser」という表現は、ブラウザから登録したサービスへ直接送る確認リクエストに、通常のブラウザアクセスと同様にそのサービス向けのCookieが付く場合がある実態と食い違っていました。新しい文言では、監視対象URLと確認履歴はブラウザ内に留まり開発者へ送られないこと、確認は中継サーバーを経由せず登録したサービスへ直接行うこと、Cookieが付く場合も送り先はそのサービス自身であることを明記しています。動作の変更はありません。掲載文は次回提出時にEdgeへ反映が必要です（Chromeは下書きのみのままです）。
+
 ## [1.0.18] - 2026-12-20
 
 ### English
